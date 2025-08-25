@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DWGAMES - Jogos retrô em pixel art. Experiências nostálgicas 8-bit e 16-bit com gameplay clássico.">
+    <meta name="keywords" content="DWGAMES, jogos pixel art, retro games, 8-bit, 16-bit, arcade">
+    <meta name="author" content="DWFORGE">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="DWGAMES - Jogos Pixel Art Retrô">
+    <meta property="og:description" content="Mergulhe no universo nostálgico dos jogos em pixel art com experiências 8-bit e 16-bit">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dwforge.com/dwgames">
+    
+    <title>DWGAMES - Jogos Pixel Art Retrô</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/dwgames.css">
+</head>
+<body class="dwgames-body">
+    <!-- Scanlines Effect -->
+    <div class="scanlines"></div>
+    
+    <!-- Header -->
+    <header class="dwgames-header">
+        <nav class="dwgames-nav">
+            <div class="nav-container">
+                <div class="dwgames-logo">
+                    <img src="assets/dwgames/pixel_logo.png" alt="DWGAMES" class="logo-image">
+                    <span class="logo-subtitle">PIXEL ART GAMES</span>
+                </div>
+                <div class="dwgames-menu">
+                    <a href="#home" class="nav-btn active">HOME</a>
+                    <a href="#games" class="nav-btn">JOGOS</a>
+                    <a href="#about" class="nav-btn">SOBRE</a>
+                    <a href="#community" class="nav-btn">COMUNIDADE</a>
+                    <a href="#contact" class="nav-btn">CONTATO</a>
+                    <a href="index.html" class="nav-btn back-btn">← DWFORGE</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="dwgames-main">
+        <!-- Hero Section -->
+        <section id="home" class="dwgames-hero">
+            <div class="hero-background"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="glitch" data-text="DWGAMES">DWGAMES</span>
+                        </h1>
+                        <p class="hero-subtitle">RETRO PIXEL ART GAMES</p>
+                        <div class="hero-description">
+                            <p>Mergulhe no universo nostálgico dos jogos retrô!</p>
+                            <p>Experiências 8-bit e 16-bit que despertam memórias afetivas.</p>
+                        </div>
+                        <div class="hero-buttons">
+                            <button class="pixel-btn primary" onclick="scrollToSection('games')">
+                                <span>JOGAR AGORA</span>
+                            </button>
+                            <button class="pixel-btn secondary" onclick="scrollToSection('about')">
+                                <span>SAIBA MAIS</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="game-screen">
+                            <div class="screen-border">
+                                <div class="screen-content">
+                                    <div class="pixel-character"></div>
+                                    <div class="pixel-coins">
+                                        <span class="coin"></span>
+                                        <span class="coin"></span>
+                                        <span class="coin"></span>
+                                    </div>
+                                    <div class="score-display">SCORE: 9999</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="dwgames-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">NOSSOS JOGOS</h2>
+                    <p class="section-subtitle">Aventuras pixeladas que marcaram época</p>
+                </div>
+                <div class="games-grid">
+                    <!-- Game 1 -->
+                    <div class="game-card">
+                        <div class="game-preview">
+                            <div class="game-screenshot">
+                                <div class="pixel-scene scene-1">
+                                    <div class="pixel-hero"></div>
+                                    <div class="pixel-enemy"></div>
+                                    <div class="pixel-platform"></div>
+                                </div>
+                            </div>
+                            <div class="game-overlay">
+                                <button class="play-btn">JOGAR</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <h3 class="game-title">PIXEL QUEST</h3>
+                            <p class="game-description">
+                                Uma aventura épica em mundo aberto com elementos RPG clássicos.
+                            </p>
+                            <div class="game-tags">
+                                <span class="tag">RPG</span>
+                                <span class="tag">AVENTURA</span>
+                                <span class="tag">8-BIT</span>
+                            </div>
+                            <div class="game-actions">
+                                <button class="pixel-btn small">DOWNLOAD</button>
+                                <button class="pixel-btn small secondary">DEMO</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game 2 -->
+                    <div class="game-card">
+                        <div class="game-preview">
+                            <div class="game-screenshot">
+                                <div class="pixel-scene scene-2">
+                                    <div class="pixel-spaceship"></div>
+                                    <div class="pixel-asteroid"></div>
+                                    <div class="pixel-stars"></div>
+                                </div>
+                            </div>
+                            <div class="game-overlay">
+                                <button class="play-btn">JOGAR</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <h3 class="game-title">SPACE RAIDERS</h3>
+                            <p class="game-description">
+                                Defenda a galáxia em batalhas espaciais intensas e frenéticas.
+                            </p>
+                            <div class="game-tags">
+                                <span class="tag">SHOOTER</span>
+                                <span class="tag">ARCADE</span>
+                                <span class="tag">16-BIT</span>
+                            </div>
+                            <div class="game-actions">
+                                <button class="pixel-btn small">DOWNLOAD</button>
+                                <button class="pixel-btn small secondary">DEMO</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game 3 -->
+                    <div class="game-card">
+                        <div class="game-preview">
+                            <div class="game-screenshot">
+                                <div class="pixel-scene scene-3">
+                                    <div class="pixel-racer"></div>
+                                    <div class="pixel-track"></div>
+                                    <div class="pixel-checkpoint"></div>
+                                </div>
+                            </div>
+                            <div class="game-overlay">
+                                <button class="play-btn">JOGAR</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <h3 class="game-title">RETRO RACER</h3>
+                            <p class="game-description">
+                                Corridas em alta velocidade com visual nostálgico dos anos 80.
+                            </p>
+                            <div class="game-tags">
+                                <span class="tag">CORRIDA</span>
+                                <span class="tag">ARCADE</span>
+                                <span class="tag">RETRO</span>
+                            </div>
+                            <div class="game-actions">
+                                <button class="pixel-btn small">DOWNLOAD</button>
+                                <button class="pixel-btn small secondary">DEMO</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game 4 -->
+                    <div class="game-card">
+                        <div class="game-preview">
+                            <div class="game-screenshot">
+                                <div class="pixel-scene scene-4">
+                                    <div class="pixel-puzzle"></div>
+                                    <div class="pixel-blocks"></div>
+                                    <div class="pixel-score"></div>
+                                </div>
+                            </div>
+                            <div class="game-overlay">
+                                <button class="play-btn">JOGAR</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <h3 class="game-title">BLOCK MASTER</h3>
+                            <p class="game-description">
+                                Quebra-cabeças viciantes que desafiam sua lógica e reflexos.
+                            </p>
+                            <div class="game-tags">
+                                <span class="tag">PUZZLE</span>
+                                <span class="tag">CASUAL</span>
+                                <span class="tag">LÓGICA</span>
+                            </div>
+                            <div class="game-actions">
+                                <button class="pixel-btn small">DOWNLOAD</button>
+                                <button class="pixel-btn small secondary">DEMO</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="dwgames-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">SOBRE A DWGAMES</h2>
+                    <p class="section-subtitle">Paixão por jogos retrô desde 1985</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="text-block">
+                            <h3>NOSSA MISSÃO</h3>
+                            <p>
+                                Resgatar a magia dos jogos clássicos através de experiências 
+                                autênticas em pixel art. Cada jogo é cuidadosamente desenvolvido 
+                                para capturar a essência nostálgica dos arcades dos anos 80 e 90.
+                            </p>
+                        </div>
+                        <div class="text-block">
+                            <h3>NOSSA FILOSOFIA</h3>
+                            <p>
+                                Acreditamos que os melhores jogos são aqueles que tocam o coração. 
+                                Por isso, priorizamos gameplay sólido, narrativas envolventes e 
+                                trilhas sonoras marcantes em todos os nossos projetos.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">JOGOS LANÇADOS</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100K+</div>
+                            <div class="stat-label">DOWNLOADS</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5★</div>
+                            <div class="stat-label">AVALIAÇÃO MÉDIA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">SUPORTE</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="dwgames-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">COMUNIDADE</h2>
+                    <p class="section-subtitle">Junte-se aos nossos jogadores</p>
+                </div>
+                <div class="community-content">
+                    <div class="community-platforms">
+                        <div class="platform-card">
+                            <div class="platform-icon">💬</div>
+                            <h3>DISCORD</h3>
+                            <p>Chat em tempo real com outros jogadores</p>
+                            <button class="pixel-btn">ENTRAR</button>
+                        </div>
+                        <div class="platform-card">
+                            <div class="platform-icon">📱</div>
+                            <h3>TELEGRAM</h3>
+                            <p>Notícias e atualizações instantâneas</p>
+                            <button class="pixel-btn">SEGUIR</button>
+                        </div>
+                        <div class="platform-card">
+                            <div class="platform-icon">🎮</div>
+                            <h3>FÓRUM</h3>
+                            <p>Discussões detalhadas sobre jogos</p>
+                            <button class="pixel-btn">ACESSAR</button>
+                        </div>
+                    </div>
+                    <div class="community-feed">
+                        <h3>ÚLTIMAS NOVIDADES</h3>
+                        <div class="news-feed">
+                            <div class="news-item">
+                                <div class="news-date">12/08/2024</div>
+                                <div class="news-title">Novo jogo em desenvolvimento!</div>
+                                <div class="news-preview">Estamos trabalhando em uma nova aventura RPG...</div>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-date">10/08/2024</div>
+                                <div class="news-title">Atualização do Space Raiders</div>
+                                <div class="news-preview">Novos níveis e melhorias de performance...</div>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-date">08/08/2024</div>
+                                <div class="news-title">Comunidade Discord ativa!</div>
+                                <div class="news-preview">Mais de 1000 membros online diariamente...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="dwgames-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">CONTATO</h2>
+                    <p class="section-subtitle">Fale conosco sobre jogos e parcerias</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">📧</div>
+                            <h4>EMAIL</h4>
+                            <p>games@dwforge.com</p>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">💬</div>
+                            <h4>DISCORD</h4>
+                            <p>DWGAMES#1985</p>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">🐦</div>
+                            <h4>TWITTER</h4>
+                            <p>@dwgames_oficial</p>
+                        </div>
+                    </div>
+                    <form class="dwgames-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>NOME</label>
+                                <input type="text" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>EMAIL</label>
+                                <input type="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>ASSUNTO</label>
+                            <select name="subject" required>
+                                <option value="">SELECIONE...</option>
+                                <option value="bug">REPORTAR BUG</option>
+                                <option value="suggestion">SUGESTÃO</option>
+                                <option value="partnership">PARCERIA</option>
+                                <option value="support">SUPORTE</option>
+                                <option value="other">OUTROS</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>MENSAGEM</label>
+                            <textarea name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="pixel-btn primary large">
+                            <span>ENVIAR MENSAGEM</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dwgames-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/dwgames/pixel_logo.png" alt="DWGAMES" class="footer-logo">
+                    <p>Forjando experiências retrô desde 2024</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>JOGOS</h4>
+                        <ul>
+                            <li><a href="#games">Todos os Jogos</a></li>
+                            <li><a href="#">Downloads</a></li>
+                            <li><a href="#">Demos</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>COMUNIDADE</h4>
+                        <ul>
+                            <li><a href="#">Discord</a></li>
+                            <li><a href="#">Telegram</a></li>
+                            <li><a href="#">Fórum</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>SUPORTE</h4>
+                        <ul>
+                            <li><a href="#contact">Contato</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Reportar Bug</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DWGAMES - Parte da DWFORGE. Todos os direitos reservados.</p>
+                <div class="footer-nav">
+                    <a href="index.html">← Voltar para DWFORGE</a>
+                    <a href="dwstudio.html">DWSTUDIO →</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/dwgames.js"></script>
+</body>
+</html>
+
